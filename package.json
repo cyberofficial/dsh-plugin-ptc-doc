@@ -1,0 +1,23 @@
+{
+  "name": "dsh-plugin-ptc-doc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PTC + dsh-doc mode: the PTC agent preset 1:1, plus the bundled dsh-doc skill so the agent answers DeepSeek Harness questions from the installed documentation",
+  "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
