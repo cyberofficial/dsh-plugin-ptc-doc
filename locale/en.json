@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PTC mode + dsh-doc",
+    "description": "Adds a session mode that is the PTC mode plugin list 1:1, plus the bundled dsh-doc skill root and automatic subagent provider/model selection authorization for sessions in this mode. The mode appears in new sessions after installing this bundle."
+  }
+}
